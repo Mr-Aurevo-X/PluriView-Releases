@@ -1,3 +1,20 @@
+Required Notice: Copyright (c) 2026 Mr-Aurevo-X. https://github.com/Mr-Aurevo-X
+
 Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
 
-Required Notice: Copyright (c) 2026 Mr-Aurevo-X. https://github.com/Mr-Aurevo-X
+This software is licensed under the PolyForm Noncommercial License 1.0.0.
+See the LICENSE file for the full terms.
+
+Third-party components bundled in PluriView (not covered by the license above):
+
+- Outfit font — Copyright 2021 The Outfit Project Authors — SIL Open Font License 1.1
+- JetBrains Mono font — Copyright 2020 The JetBrains Mono Project Authors — SIL Open Font License 1.1
+- React, React DOM — Copyright (c) Meta Platforms, Inc. and affiliates — MIT
+- Tauri and its plugins — Copyright (c) The Tauri Programme within The Commons Conservancy — Apache-2.0 OR MIT
+- Rust crates compiled into the executable — each under its own license (MIT, Apache-2.0, MPL-2.0, Unicode-3.0, BSD, ISC, Zlib, CDLA-Permissive-2.0)
+
+The OFL texts ship with the app (legal folder of the install directory).
+
+Content and data shown in the app belong to their owners and are not relicensed:
+headlines and excerpts (their outlets and authors), market data (Yahoo Finance and
+its providers; European Central Bank), machine translation (MyMemory, Translated srl).

@@ -22,7 +22,7 @@ If you modify and redistribute the software under the LICENSE (non-commercial on
 
 ## Third-party marks
 
-Names of companies, products, publications and platforms shown in the app (for example the outlets listed in the app's *Sources and rights* page, the European institutions, CoinGecko and the European Central Bank) are trademarks of their respective owners. They are used only to identify the subject or the source of a story (nominative use). Their presence implies no affiliation, sponsorship, or endorsement.
+Names of companies, products, publications and platforms shown in the app (for example the outlets listed in the app's *Sources and rights* page, the European institutions, Yahoo Finance and the European Central Bank) are trademarks of their respective owners. They are used only to identify the subject or the source of a story (nominative use). Their presence implies no affiliation, sponsorship, or endorsement.
 
 ## Contact
 
