@@ -2,17 +2,17 @@
 
 Publisher: Mr-Aurevo-X  
 Product: PluriView  
-Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
+Copyright (C) 2026 Mr-Aurevo-X
 
-The English `LICENSE` (PolyForm Noncommercial 1.0.0) is the license grant. These terms add operational rules. They are not a second license.
+The license is the GNU General Public License, version 3 or later (`LICENSE`). These terms describe the official builds and the content the app shows. They do not restrict any right the GPL grants.
 
-## 1. License
+## 1. License and official builds
 
-Use is free for **non-commercial** purposes under `LICENSE`. Commercial resale, paid wrapping, paid SaaS, or sublicensing requires a separate written agreement.
+PluriView is free software under GPL-3.0-or-later. Source code: https://github.com/Mr-Aurevo-X/ViewKit (`apps/pluriview`).
 
-Official distribution: https://github.com/Mr-Aurevo-X/PluriView-Releases
+Official binaries: the GitHub Releases of `Mr-Aurevo-X/PluriView-Releases`. Versions 2.0.6 and earlier were published under the PolyForm Noncommercial License 1.0.0 and remain under that license.
 
-You must keep copyright notices and source headers. You must not strip the legal text shown in Settings.
+Copies must keep the copyright notices, the source headers and the legal texts, as the GPL requires. Names and logos: see `TRADEMARK.md`.
 
 ## 2. Third-party content
 
@@ -36,9 +36,9 @@ You assume **100%** of the risk for how you run, configure, and operate the prog
 
 Windows may flag the app as potentially unsafe: binaries are not Authenticode-signed (no paid publisher certificate). That is a SmartScreen reputation warning, not an antivirus verdict.
 
-## 5. Closed inner-source
+## 5. Contributions
 
-Public repositories are **read-only distributions**. Pull requests, issues, and external contributions are not accepted.
+Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see `SECURITY.md` (private reporting). See `CONTRIBUTING.md`.
 
 ## 6. Governing law
 

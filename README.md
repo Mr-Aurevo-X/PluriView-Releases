@@ -1,64 +1,60 @@
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
-
 # PluriView
 
-A local news reader for Windows: Belgium, France, Luxembourg, the European Union and the rest of the world, read straight from public feeds, grouped and cross-checked. Void Glow theme, French, English and Dutch interface.
+[![PluriView version](https://img.shields.io/github/v/release/Mr-Aurevo-X/PluriView-Releases?style=flat-square&label=&color=e53935)](https://github.com/Mr-Aurevo-X/PluriView-Releases/releases/latest)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
+[![Platform: Windows 10/11 x64](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-555?style=flat-square)](#download)
 
-**Windows 10 / 11 · 64-bit** · **unsigned** installer (SmartScreen may warn).
+A local news reader for Windows: Belgium, France, Luxembourg, the European Union and the rest of the world, read straight from public feeds, grouped and cross-checked. French, English and Dutch interface.
 
-Download: [latest release](https://github.com/Mr-Aurevo-X/PluriView-Releases/releases/latest) → `PluriView_<version>_x64-setup.exe`. This repository only hosts the installers and the legal texts; the source code is private.
+This repository hosts the official installers. The source code is in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit) (`apps/pluriview`).
 
 ![PluriView](docs/screenshots/ui.png)
 
-## What it does
+## Features
 
-- **Journal** — a front page that mixes everything, then five desks: Belgium, France, Luxembourg, Europe (EU institutions and legislation only) and World. Each source belongs to exactly one desk. Articles about the same story are grouped; a story published by at least two distinct outlets within 72 hours is marked *cross-checked*, otherwise it carries a *single source* badge. Headlines and excerpts are quoted as published (excerpt cut at 280 characters), never rewritten, with the outlet's name and a link to the original article.
-- **Markets** — live quotes from free sources: stock indices BEL 20, AEX, CAC 40, DAX, Euro Stoxx 50 and S&P 500, gold and Brent (Yahoo Finance), the EUR/USD, EUR/GBP and EUR/CHF reference rates and the ECB key interest rates (European Central Bank). No crypto.
-- **More** — Following, Glossary (politics, law, economics), Charter (method, sources and rights), Settings (source health, languages, theme, updates). In *Settings* you can switch off any built-in source and add up to 30 feeds of your own (https only).
+A local news reader for Belgium, France, Luxembourg, the European Union and the rest of the world.
 
-Articles stay in their original language (French, Dutch, German, Luxembourgish, English). A story is translated only when you press *Translate*, and the result is labelled as machine translation.
+- **Journal**: a front page that mixes everything, then five desks: Belgium, France, Luxembourg, Europe (EU institutions and legislation only) and World. A story published by two distinct domains within 72 hours is marked *cross-checked*; otherwise it carries a *single source* badge.
+- **Markets**: quotes from free sources that need no key: stock indices (BEL 20, AEX, CAC 40, DAX, Euro Stoxx 50, S&P 500), gold and Brent (Yahoo Finance), EUR/USD, EUR/GBP and EUR/CHF reference rates and ECB key rates (European Central Bank). No crypto: that is CryptoView's job.
+- **More**: Following, Glossary (politics, law, economics), Charter (method, sources and rights), Settings.
 
-Follows, read stories and settings stay on your computer. No account, no telemetry, no server of our own.
+Articles stay in their original language (French, Dutch, German, Luxembourgish, English); translation only happens on request and is labelled as machine translation. Interface in French, English and Dutch. The curated sources are listed in [`apps/pluriview/docs/sources.md`](https://github.com/Mr-Aurevo-X/ViewKit/blob/main/apps/pluriview/docs/sources.md).
 
-## Install
+Quotes in the Markets tab are not investment advice.
+
+## Download
 
 1. Download `PluriView_<version>_x64-setup.exe` from the [latest release](https://github.com/Mr-Aurevo-X/PluriView-Releases/releases/latest).
-2. Run it and follow the installer, then start **PluriView** from the Start menu.
-3. To update, run the newer installer over the existing install.
+2. Check its SHA-256 against the one given in the release note:
 
-If SmartScreen shows "Windows protected your PC": *More info* → *Run anyway*. The binaries are not Authenticode-signed; this is a reputation warning, not an antivirus verdict.
+   ```powershell
+   Get-FileHash .\PluriView_2.1.0_x64-setup.exe -Algorithm SHA256
+   ```
 
-### Requirements
+3. Run it, then start **PluriView** from the Start menu. To update, run the newer installer over the existing install.
 
-- **WebView2 Runtime** — already present on an up-to-date Windows 10 / 11. Otherwise the installer fetches it, or:
+Windows 10 or 11, x64, with the WebView2 Runtime (already present on an up-to-date Windows; otherwise `winget install -e --id Microsoft.EdgeWebView2Runtime`). The installer is not Authenticode-signed: if SmartScreen shows "Windows protected your PC", choose *More info* → *Run anyway*. That is a reputation warning, not an antivirus verdict.
 
-```powershell
-winget install -e --id Microsoft.EdgeWebView2Runtime
-```
+**Updates.** At launch, then at the interval chosen in Settings (every 24 hours by default), PluriView reads `latest.json` from the latest release of this repository. If it is newer, a banner links to the release page. Nothing is downloaded or installed automatically; the check can be turned off in Settings.
 
-- An **Internet connection** (news feeds, quotes). Without one, the last copy of the journal stays readable.
+## Privacy
 
-## Updates
+No account, no telemetry, no Mr-Aurevo-X server. Every request goes straight from your computer to a public feed or data provider, which sees your IP address. [PRIVACY.md](PRIVACY.md) lists every host the app contacts, what stays on your computer and how to delete it all.
 
-At launch, and then at the interval chosen in *Settings* (every 24 hours by default), PluriView reads `latest.json` from the latest release of this repository on `github.com` (read-only). If it is newer, a banner offers a link to the release page. Nothing is downloaded or installed automatically. The check can be turned off in *Settings*.
+## Build from source
 
-## Network
+See the [ViewKit README](https://github.com/Mr-Aurevo-X/ViewKit#build-from-source): `npm install`, `npm run check`, then `npm run installer` in `apps/pluriview`.
 
-The public news feeds listed in the app (*Charter › Sources and rights*) and the feeds you add yourself, `query1.finance.yahoo.com` and `data-api.ecb.europa.eu` (quotes), `api.mymemory.translated.net` (only when you translate a story), `github.com` (release check). Details in [PRIVACY.md](PRIVACY.md).
+## Security / Contributing
 
-## Not advice
-
-PluriView is a reading tool. It writes no articles and gives no opinion. Quotes in the Markets tab are not investment advice.
-
-Read-only distribution: no pull requests, no issues, no external contributions.
+Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see [SECURITY.md](SECURITY.md) (private reporting). Please open issues in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit/issues) ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## License
 
-PluriView is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE): free for personal, non-commercial use. Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
+Copyright (C) 2026 Mr-Aurevo-X. PluriView is free software under the [GNU General Public License v3.0 or later](LICENSE), provided as is, without warranty of any kind. See [NOTICE](NOTICE), [TERMS.md](TERMS.md), [TRADEMARK.md](TRADEMARK.md) (names and logos are not covered by the GPL) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). An unofficial French note is in [LICENSE.fr.md](LICENSE.fr.md).
 
-- [LICENSE](LICENSE) — the license text (French informative translation: [LICENSE.fr.md](LICENSE.fr.md))
-- [NOTICE](NOTICE) — required notice and third-party credits
-- [TRADEMARK.md](TRADEMARK.md) — names and logos
-- [TERMS.md](TERMS.md) — terms of use · [PRIVACY.md](PRIVACY.md) — privacy
+Versions 2.0.6 and earlier were released under the PolyForm Noncommercial License 1.0.0 and remain under that license.
 
-Headlines and excerpts belong to their publishers and authors. Market data: Yahoo Finance and the European Central Bank. Translation: MyMemory.
+---
+
+[mr-aurevo-x.github.io](https://mr-aurevo-x.github.io)
