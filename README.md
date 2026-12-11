@@ -8,6 +8,8 @@ A local news reader for Windows: Belgium, France, Luxembourg, the European Union
 
 Download: [latest release](https://github.com/Mr-Aurevo-X/PluriView-Releases/releases/latest) → `PluriView_<version>_x64-setup.exe`. This repository only hosts the installers and the legal texts; the source code is private.
 
+![PluriView](docs/screenshots/ui.png)
+
 ## What it does
 
 - **Journal** — a front page that mixes everything, then five desks: Belgium, France, Luxembourg, Europe (EU institutions and legislation only) and World. Each source belongs to exactly one desk. Articles about the same story are grouped; a story published by at least two distinct outlets within 72 hours is marked *cross-checked*, otherwise it carries a *single source* badge. Headlines and excerpts are quoted as published (excerpt cut at 280 characters), never rewritten, with the outlet's name and a link to the original article.
